@@ -20,6 +20,7 @@ it keep at least one tunnel up at all time. No router really manage to do that a
 It's a pity as it makes the use for interactive services limited.
 The router has no Flood Fill functionality, but it should be pretty easy to add.
 I was working on I2CP and a streaming library at the time of the last commit.
+The project files is for Visual Studio 2008.
 
 To seed the router database, you can copy the files from another I2P router to the
 directory printed at startup by the example program as "NetDb: Path: ...".
@@ -27,3 +28,7 @@ directory printed at startup by the example program as "NetDb: Path: ...".
 I hope this can be used for something. Perhaps to understand some part of the I2P protocol.
 Making this, I looked a lot at the Purple I2P and Java implementations.
 If you find it useful for something or just want to donate, you can do that to BTC: 1CBfaj7mmzNPm2W9PKDGjtrwco7Y34dqFe
+
+References:
+PurpleI2P (C++) : <https://github.com/PurpleI2P/i2pd>
+Reference (Java): <https://github.com/i2p/i2p.i2p>
