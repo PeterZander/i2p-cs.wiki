@@ -30,5 +30,5 @@ Making this, I looked a lot at the Purple I2P and Java implementations.
 If you find it useful for something or just want to donate, you can do that to BTC: 1CBfaj7mmzNPm2W9PKDGjtrwco7Y34dqFe
 
 References:
-PurpleI2P (C++) : <https://github.com/PurpleI2P/i2pd>
+PurpleI2P (C++) : <https://github.com/PurpleI2P/i2pd>  
 Reference (Java): <https://github.com/i2p/i2p.i2p>
