@@ -1,10 +1,10 @@
-My goals for this project was to make a C# router for I2P that was:
+My goals for this project was to make a C# router for I2P that was:  
 * Small
 * Simple to understand
 * Standalone to be simple to integrate and use
 * Fast avoiding memory copies
 
-Some of the results:
+Some of the results:  
 * As I started with .NET 3.5, I used BouncyCastle to get a BigInteger.
 * It also uses Chaos.NaCl to get EdDSA-SHA512-Ed25519 that is frequently used in I2P
 * NTCP was made single threaded to be simple to follow, but it needs attention, and should probably use "async"
@@ -29,6 +29,6 @@ I hope this can be used for something. Perhaps to understand some part of the I2
 Making this, I looked a lot at the Purple I2P and Java implementations.
 If you find it useful for something or just want to donate, you can do that to BTC: 1CBfaj7mmzNPm2W9PKDGjtrwco7Y34dqFe
 
-References:
+References:  
 PurpleI2P (C++) : <https://github.com/PurpleI2P/i2pd>  
 Reference (Java): <https://github.com/i2p/i2p.i2p>
