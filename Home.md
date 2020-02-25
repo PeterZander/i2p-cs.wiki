@@ -32,3 +32,6 @@ If you find it useful for something or just want to donate, you can do that to B
 References:  
 PurpleI2P (C++) : <https://github.com/PurpleI2P/i2pd>  
 Reference (Java): <https://github.com/i2p/i2p.i2p>
+
+Status update 2020-02-25:
+Sending and receiving datagrams work now, and ElGamal/AES+SessionTags is implemented.
