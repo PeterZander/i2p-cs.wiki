@@ -28,6 +28,6 @@ References:
 PurpleI2P (C++) : <https://github.com/PurpleI2P/i2pd>  
 Reference (Java): <https://github.com/i2p/i2p.i2p>
 
-Status update 2020-02-25:
-Bootstrapping is implemented so running the small demo I2P/Program.cs work without any extra files.
+**Status update 2020-02-25:**  
+Bootstrapping is implemented so running the small demo I2P/Program.cs work without any extra files.  
 Sending and receiving datagrams work now, and ElGamal/AES+SessionTags is implemented.
