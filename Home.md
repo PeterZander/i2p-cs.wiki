@@ -31,3 +31,8 @@ Reference (Java): <https://github.com/i2p/i2p.i2p>
 **Status update 2020-02-25:**  
 Bootstrapping is implemented so running the small demo I2P/Program.cs work without any extra files.  
 Sending and receiving datagrams work now, and ElGamal/AES+SessionTags is implemented.
+
+**Status update 2020-03-11:**  
+Added a subset of the I2CP protocol used by BiglyBT to see if the router works. It does not.  
+Most things looks OK. Published destinations can be found. The demo projects I2PEchoClient/Server can find each other and exchange data through tunnels.
+The only clue I got what could be wrong is that i2pd reports "ElGamal decrypt hash doesn't match" when receiving Garlic to a destination. The strange thing is that the same ElGamal code works to update floodfills with published lease sets packed in Garlic. The only reason I can think of what can go wrong is that the wrong public key is used when doing the EG encryption, but I cannot find what could be causing that.
