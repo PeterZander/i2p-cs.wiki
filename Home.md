@@ -36,3 +36,7 @@ Sending and receiving datagrams work now, and ElGamal/AES+SessionTags is impleme
 Added a subset of the I2CP protocol used by BiglyBT to see if the router works. It does not.  
 Most things looks OK. Published destinations can be found. The demo projects I2PEchoClient/Server can find each other and exchange data through tunnels.
 The only clue I got what could be wrong is that i2pd reports "ElGamal decrypt hash doesn't match" when receiving Garlic to a destination. The strange thing is that the same ElGamal code works to update floodfills with published lease sets packed in Garlic. The only reason I can think of what can go wrong is that the wrong public key is used when doing the EG encryption, but I cannot find what could be causing that.
+
+**Status update 2020-03-21:**  
+It is working! I have been running the router with BiglyBt for a couple of days, and it seems happy.  
+Destinations uses the public key in the LeaseSet, not the public key for the Destination. The Java implementation changes these keys at router startup, and i2pd have a separate key that is saved with the tunnel info. Currently this implementation uses the Destination public key for local Destinations, but I will probably change that when I have some time to retest it.
